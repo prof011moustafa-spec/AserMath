@@ -1,0 +1,8 @@
+{
+  "name": "طريقك للامتياز — Prep 3 Math Adaptive Tutor",
+  "description": "Adaptive AI interactive math tutor for Egyptian Grade 9 (3rd Preparatory Language Schools) covering all 8 official Ministry of Education guidance models (136 questions), 9 interactive SVG labs, Egyptian Arabic voice coaching, and parent diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
